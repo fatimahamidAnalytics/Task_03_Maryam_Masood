@@ -160,6 +160,6 @@ This project demonstrates the fundamental principles of AI recommendation system
 
 ## Author
 
-**Fatima Hamid**
+**Maryam Masood**
 
 Biostatistics Student | Learning Artificial Intelligence and Machine Learning
